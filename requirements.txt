@@ -1,0 +1,5 @@
+streamlit>=1.32
+pandas>=1.5
+matplotlib>=3.7
+numpy>=1.23
+openpyxl>=3.1
